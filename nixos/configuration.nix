@@ -68,6 +68,7 @@
     xkcd-font
     google-fonts
     corefonts
+    noto-fonts
   ];
 
   services.displayManager.sddm.enable = true;
