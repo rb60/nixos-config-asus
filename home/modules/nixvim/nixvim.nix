@@ -102,6 +102,51 @@
 						noremap = true;
 				};
 			}
+			{
+				mode = "n";
+				key = "<S-l>";
+				action = "<cmd>BufferLineCycleNext<CR>";
+				options = {
+					desc = "Next buffer";
+					silent = true;
+				};
+			}
+			{
+				mode = "n";
+				key = "<S-h>";
+				action = "<cmd>BufferLineCyclePrev<CR>";
+				options = {
+					desc = "Previous buffer";
+					silent = true;
+				};
+			}
+			{
+				mode = "n";
+				key = "<leader>bd";
+				action = "<cmd>bdelete<CR>";
+				options = {
+					desc = "Delete current buffer";
+					silent = true;
+				};
+			}
+			{
+				mode = "n";
+				key = "<leader>bp";
+				action = "<cmd>BufferLineTogglePin<CR>";
+				options = {
+					desc = "Pin/unpin buffer";
+					silent = true;
+				};
+			}
+			{
+				mode = "n";
+				key = "<leader>bo";
+				action = "<cmd>BufferLineCloseOthers<CR>";
+				options = {
+					desc = "Close other buffers";
+					silent = true;
+				};
+			}
 			];
 
 		diagnostic.settings = {
