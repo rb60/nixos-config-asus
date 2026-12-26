@@ -12,10 +12,17 @@
 			inputs.nixpkgs.follows = "nixpkgs";
 
 		};
+
+		plasma-manager =
+		{
+			url = "github:nix-community/plasma-manager";
+			inputs.nixpkgs.follows = "nixpkgs";
+			inputs.home-manager.follows = "home-manager";
+		};
 	
 	};
 
-	outputs = { nixpkgs, home-manager, nixvim, ...}:
+	outputs = { nixpkgs, home-manager, nixvim, plasma-manager, ...}:
 		let 
 			system = "x86_64-linux";
 		in{
@@ -27,7 +34,9 @@
 		homeConfigurations.tima = home-manager.lib.homeManagerConfiguration {
 			pkgs = nixpkgs.legacyPackages.${system};
 			modules = [ ./home/home.nix 
-				    nixvim.homeModules.nixvim ];
+				    nixvim.homeModules.nixvim 
+				    plasma-manager.homeManagerModules.plasma-manager
+				    ];
 		};
 		
 	}; 
