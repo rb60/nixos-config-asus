@@ -344,7 +344,7 @@
      '';
     })
     ];
-
+  documentation.doc.enable = false;
 
   services.lact = {
     enable = true;
