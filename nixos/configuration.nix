@@ -96,14 +96,12 @@
     pulse.enable = true;
     alsa.enable = true;
     alsa.support32Bit = true;
-    jack.enable = true;
     wireplumber.enable = true;
   };
 
   hardware.bluetooth = 
   {
   	enable = true;
-  	powerOnBoot = true;
   };
   
 
@@ -189,7 +187,7 @@
       OLLAMA_ORIGINS = "*";
     };
     rocmOverrideGfx = "11.0.2";
-    models = "/mnt/Elements/Models";
+    modelsDir = "/mnt/Elements/Models";
     loadModels = 
     [ 
       "llama3.1:8b"
@@ -250,7 +248,6 @@
     prusa-slicer
     dconf-editor
     python3
-    python3Packages.beautifulsoup4
     zoom-us
     legcord
     qbittorrent
