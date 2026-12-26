@@ -25,6 +25,7 @@
 		./modules/nixvim/nixvim.nix
 		./modules/bash/bash.nix
 		./modules/kitty/kitty.nix
+		./modules/plasma.nix
 	];
 
 	programs.direnv =
