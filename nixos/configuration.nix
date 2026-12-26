@@ -319,7 +319,7 @@
     plantuml
     jsonfmt
     texliveFull
-    ltex-ls
+    ltex-ls-plus
     redis
     hplipWithPlugin
     usb-modeswitch
