@@ -35,7 +35,7 @@
 			pkgs = nixpkgs.legacyPackages.${system};
 			modules = [ ./home/home.nix 
 				    nixvim.homeModules.nixvim 
-				    plasma-manager.homeManagerModules.plasma-manager
+				    plasma-manager.homeModules.plasma-manager
 				    ];
 		};
 		
