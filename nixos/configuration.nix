@@ -76,7 +76,7 @@
   services.desktopManager.plasma6.enable = true;
 
   services.xserver.xkb = {
-    layout = "us,ua";
+    layout = "us,ua,fi";
   };
 
   services.envfs.enable = true;
